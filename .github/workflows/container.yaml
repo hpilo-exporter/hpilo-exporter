@@ -36,7 +36,7 @@ jobs:
           fi
 
       - name: Build & push Docker image
-        uses: mr-smithers-excellent/docker-build-push@3714eb54de0c1b0f96899c36190090b21cd44a6e # v7.1
+        uses: mr-smithers-excellent/docker-build-push@d5c61b2f16a7e023c9bc5a81335ad0030486980d # v7.2
         with:
           image: hpilo-exporter
           registry: ghcr.io
